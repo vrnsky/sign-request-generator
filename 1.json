@@ -1,0 +1,56 @@
+{
+  "decision": {
+    "resultCode": "SEND_TO_BANK"
+  },
+  "documents": [
+    {
+      "type": "doc_finReportQ",
+      "files": [
+        {
+          "fileName": "bg_agentRelationAgreement.docx"
+        }
+      ]
+    },
+    {
+      "type": "doc_principalForm",
+      "files": [
+        {
+          "fileName": "bg_declarationBenOwner.docx"
+        }
+      ]
+    },
+    {
+      "type": "doc_executedContracts",
+      "files": [
+        {
+          "fileName": "bg_finReportGenerated.xlsx"
+        }
+      ]
+    },
+    {
+      "type": "doc_guarantorDocumentEIO",
+      "files": [
+        {
+          "fileName": "5.txt"
+        }
+      ]
+    },
+    {
+      "type": "doc_principalForm",
+      "files": [
+        {
+          "fileName": "bg_persDataAgreeEioBg.docx"
+        }
+      ]
+    },
+    {
+      "type": "doc_requestBkiPerson",
+      "files": [
+        {
+          "fileName": "bg_requestBkiPerson.docx"
+        }
+      ]
+    }
+  ]
+}
+
